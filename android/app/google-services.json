@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902245331490",
+    "project_id": "d-c-i-whats-app-connect-nrm044",
+    "storage_bucket": "d-c-i-whats-app-connect-nrm044.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902245331490:android:1907ad582c375c8fe5d07b",
+        "android_client_info": {
+          "package_name": "com.mycompany.dciwhatsappconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGq7JaEdzS9VrF8LVVQC09BR3i25Spgfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
